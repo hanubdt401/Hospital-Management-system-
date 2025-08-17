@@ -1,0 +1,7 @@
+patient_id,mobile,appointment_id,status,message
+P0001,,A01604,Rejected,"❌ Hello Vivaan Sharma, your appointment (ID: A01604) has been REJECTED."
+P0001,,A01604,Confirmed,"✅ Hello Vivaan Sharma, your appointment (ID: A01604) has been CONFIRMED."
+P0001,,A01604,Confirmed,"✅ Hello Vivaan Sharma, your appointment (ID: A01604) has been CONFIRMED."
+P00503,,A01605,Confirmed,"✅ Hello nan, your appointment (ID: A01605) has been CONFIRMED. See you soon!"
+P00503,,A01605,Confirmed,"✅ Hello nan, your appointment (ID: A01605) has been CONFIRMED. See you soon!"
+P00503,7760164472.0,A01606,Confirmed,"✅ Hello Hans, your appointment (ID: A01606) has been CONFIRMED. See you soon!"

@@ -1,0 +1,81 @@
+doctor_id,name,department,specialization,experience_years,email,phone,city
+D001,Vihaan Sharma,Oncology,Oncologist,8,vihaan.sharma229@example.com,6680402501,Jaipur
+D002,Diya Reddy,Gynecology,Gynecologist,19,diya.reddy285@example.com,7631930086,Bengaluru
+D003,Myra Nair,Neurology,Neurologist,30,myra.nair388@example.com,8868570220,Mumbai
+D004,Vihaan Khan,Oncology,Oncologist,15,vihaan.khan651@healthmail.in,7322966171,Kolkata
+D005,Ishaan Gupta,General Medicine,General Physician,8,ishaan.gupta702@healthmail.in,6203229836,Kolkata
+D006,Myra Iyer,Oncology,Oncologist,5,myra.iyer253@medhub.org,8745391478,Chennai
+D007,Sai Kapoor,ENT,ENT Specialist,20,sai.kapoor66@healthmail.in,9542596187,Delhi
+D008,Vihaan Patel,ENT,ENT Specialist,6,vihaan.patel465@example.com,8975168513,Chennai
+D009,Anika Kapoor,General Medicine,General Physician,30,anika.kapoor1@medhub.org,8413982250,Ahmedabad
+D010,Aditya Kapoor,General Medicine,General Physician,25,aditya.kapoor129@example.com,9915699767,Kolkata
+D011,Aadhya Das,General Medicine,General Physician,15,aadhya.das124@example.com,7005507000,Delhi
+D012,Aditya Nair,Pediatrics,Pediatrician,9,aditya.nair686@healthmail.in,7578524406,Delhi
+D013,Diya Khan,Gynecology,Gynecologist,28,diya.khan747@example.com,6078115114,Hyderabad
+D014,Myra Kapoor,General Medicine,General Physician,4,myra.kapoor52@medhub.org,6998142403,Kolkata
+D015,Ishaan Kapoor,Gynecology,Gynecologist,10,ishaan.kapoor434@medhub.org,9129557055,Jaipur
+D016,Sai Sharma,General Medicine,General Physician,3,sai.sharma872@example.com,6562182564,Lucknow
+D017,Ishita Nair,Dermatology,Dermatologist,30,ishita.nair268@example.com,8236237049,Hyderabad
+D018,Aditya Nair,Pediatrics,Pediatrician,17,aditya.nair272@example.com,8883187696,Bengaluru
+D019,Anika Patel,Neurology,Neurologist,29,anika.patel138@healthmail.in,6871223685,Pune
+D020,Vivaan Verma,ENT,ENT Specialist,27,vivaan.verma284@example.com,6319147519,Chennai
+D021,Anika Sharma,Dermatology,Dermatologist,19,anika.sharma566@example.com,9138788221,Jaipur
+D022,Diya Menon,Orthopedics,Orthopedic Surgeon,30,diya.menon953@example.com,7988073988,Mumbai
+D023,Ishaan Iyer,Neurology,Neurologist,13,ishaan.iyer894@example.com,9284372013,Hyderabad
+D024,Ishaan Singh,General Medicine,General Physician,13,ishaan.singh696@medhub.org,8919192147,Delhi
+D025,Diya Menon,General Medicine,General Physician,4,diya.menon395@medhub.org,7270957763,Hyderabad
+D026,Ananya Menon,Dermatology,Dermatologist,22,ananya.menon869@example.com,8563651637,Chennai
+D027,Navya Menon,Oncology,Oncologist,13,navya.menon562@example.com,8245644249,Chennai
+D028,Aditya Patel,General Medicine,General Physician,22,aditya.patel649@medhub.org,8092381096,Hyderabad
+D029,Myra Khan,Emergency,Emergency Medicine,7,myra.khan736@medhub.org,9426077141,Jaipur
+D030,Myra Sharma,General Medicine,General Physician,8,myra.sharma940@example.com,9145537488,Kolkata
+D031,Anika Das,Orthopedics,Orthopedic Surgeon,24,anika.das883@healthmail.in,9226756202,Pune
+D032,Ananya Singh,General Medicine,General Physician,3,ananya.singh142@example.com,7312434083,Lucknow
+D033,Aarav Jain,Emergency,Emergency Medicine,13,aarav.jain489@example.com,8238857784,Pune
+D034,Diya Das,Cardiology,Cardiologist,13,diya.das345@medhub.org,9789959560,Kolkata
+D035,Arjun Jain,Gynecology,Gynecologist,6,arjun.jain52@healthmail.in,9343829484,Jaipur
+D036,Vivaan Singh,Pediatrics,Pediatrician,21,vivaan.singh71@medhub.org,6791011652,Pune
+D037,Aadhya Iyer,Emergency,Emergency Medicine,20,aadhya.iyer987@medhub.org,6713595939,Mumbai
+D038,Aditya Menon,Pediatrics,Pediatrician,4,aditya.menon714@healthmail.in,6750560604,Ahmedabad
+D039,Vihaan Khan,Dermatology,Dermatologist,21,vihaan.khan913@healthmail.in,7479285447,Pune
+D040,Ananya Jain,Pediatrics,Pediatrician,27,ananya.jain958@example.com,8824630812,Pune
+D041,Ananya Patel,Emergency,Emergency Medicine,23,ananya.patel902@healthmail.in,6512452474,Bengaluru
+D042,Aditya Patel,Pediatrics,Pediatrician,13,aditya.patel709@example.com,8635395343,Mumbai
+D043,Vihaan Mishra,Pediatrics,Pediatrician,11,vihaan.mishra123@medhub.org,7172575982,Delhi
+D044,Sai Patel,Cardiology,Cardiologist,23,sai.patel547@example.com,8002967102,Ahmedabad
+D045,Myra Singh,Orthopedics,Orthopedic Surgeon,2,myra.singh259@healthmail.in,6840601539,Hyderabad
+D046,Anika Kapoor,ENT,ENT Specialist,20,anika.kapoor611@medhub.org,7739254509,Hyderabad
+D047,Ayaan Gupta,Pediatrics,Pediatrician,9,ayaan.gupta677@example.com,7251464022,Ahmedabad
+D048,Aditya Gupta,Pediatrics,Pediatrician,30,aditya.gupta271@medhub.org,7456980137,Lucknow
+D049,Rohan Das,Neurology,Neurologist,15,rohan.das706@healthmail.in,9954004320,Lucknow
+D050,Ishita Sharma,Oncology,Oncologist,19,ishita.sharma42@example.com,9542948944,Delhi
+D051,Vihaan Jain,Orthopedics,Orthopedic Surgeon,11,vihaan.jain422@medhub.org,9298543394,Jaipur
+D052,Aarav Gupta,General Medicine,General Physician,15,aarav.gupta424@example.com,7564402128,Ahmedabad
+D053,Vihaan Sharma,Emergency,Emergency Medicine,26,vihaan.sharma246@medhub.org,7304281961,Pune
+D054,Aarohi Mishra,Oncology,Oncologist,14,aarohi.mishra855@healthmail.in,9253958827,Kolkata
+D055,Ananya Kapoor,General Medicine,General Physician,9,ananya.kapoor841@example.com,8785684437,Kolkata
+D056,Myra Singh,Pediatrics,Pediatrician,23,myra.singh245@medhub.org,9270778368,Chennai
+D057,Ira Sharma,Orthopedics,Orthopedic Surgeon,17,ira.sharma989@medhub.org,8884547461,Ahmedabad
+D058,Ishaan Singh,Emergency,Emergency Medicine,23,ishaan.singh408@medhub.org,6888337780,Hyderabad
+D059,Krishna Gupta,Oncology,Oncologist,8,krishna.gupta765@example.com,9977112030,Delhi
+D060,Aadhya Khan,Orthopedics,Orthopedic Surgeon,8,aadhya.khan544@healthmail.in,7108629142,Pune
+D061,Aarav Kapoor,Gynecology,Gynecologist,29,aarav.kapoor295@medhub.org,7099296439,Ahmedabad
+D062,Vihaan Reddy,ENT,ENT Specialist,19,vihaan.reddy368@medhub.org,8929625670,Lucknow
+D063,Ira Jain,Oncology,Oncologist,25,ira.jain819@example.com,8212776106,Bengaluru
+D064,Rohan Kapoor,Gynecology,Gynecologist,2,rohan.kapoor594@healthmail.in,7027115959,Chennai
+D065,Ishaan Jain,Gynecology,Gynecologist,26,ishaan.jain303@medhub.org,8840726638,Jaipur
+D066,Aadhya Verma,ENT,ENT Specialist,1,aadhya.verma271@medhub.org,6466589120,Jaipur
+D067,Ananya Menon,Pediatrics,Pediatrician,21,ananya.menon65@medhub.org,9934193408,Chennai
+D068,Siya Das,Dermatology,Dermatologist,22,siya.das973@medhub.org,9578686926,Mumbai
+D069,Myra Das,Pediatrics,Pediatrician,28,myra.das372@example.com,8593311846,Lucknow
+D070,Aarav Sharma,Dermatology,Dermatologist,8,aarav.sharma129@medhub.org,7072283190,Chennai
+D071,Arjun Nair,Oncology,Oncologist,26,arjun.nair179@example.com,6137502141,Hyderabad
+D072,Ira Das,Dermatology,Dermatologist,17,ira.das608@example.com,9590785490,Ahmedabad
+D073,Siya Khan,Neurology,Neurologist,16,siya.khan730@healthmail.in,6831165735,Pune
+D074,Myra Nair,Emergency,Emergency Medicine,14,myra.nair102@medhub.org,6867724234,Kolkata
+D075,Vihaan Singh,ENT,ENT Specialist,11,vihaan.singh682@healthmail.in,8964004731,Bengaluru
+D076,Ishita Nair,General Medicine,General Physician,11,ishita.nair687@example.com,9367879635,Mumbai
+D077,Arjun Gupta,Gynecology,Gynecologist,8,arjun.gupta868@example.com,8837588986,Jaipur
+D078,Aarav Menon,Oncology,Oncologist,1,aarav.menon185@healthmail.in,8931160790,Jaipur
+D079,Ayaan Khan,ENT,ENT Specialist,15,ayaan.khan350@example.com,8339581700,Ahmedabad
+D080,Diya Das,Emergency,Emergency Medicine,15,diya.das425@healthmail.in,7714264603,Lucknow
